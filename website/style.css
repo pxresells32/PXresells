@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: linear-gradient(to right, #2c3e50, #3498db);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+}
+/* Styling the Navigation Bar */
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline; /* Makes the list horizontal */
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none; /* Removes the underline */
+    font-weight: bold;
+}
+
+/* Styling the Image */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+.banner {
+    background-color: #3498db; /* A nice blue color */
+    color: white;             /* Makes the text white */
+    padding: 60px 20px;       /* Adds space inside the banner */
+    text-align: center;       /* Centers the text */
+}
+
+.banner h1 {
+    font-size: 3em;           /* Makes the title big */
+    margin-bottom: 10px;
+    color: white;             /* Overrides previous h1 colors if needed */
+}
+
+.banner p {
+    font-size: 1.2em;
+    opacity: 0.9;             /* Makes the sub-text slightly softer */
+}
+/* Mobile Styles */
+@media screen and (max-width: 600px) {
+    .banner h1 {
+        font-size: 2em; /* Smaller text for smaller screens */
+    }
+
+    .banner {
+        padding: 40px 10px; /* Less padding so text has more room */
+    }
+
+    nav li {
+        display: block; /* Stacks the links vertically instead of side-by-side */
+        margin: 10px 0;
+    }
+}
+img {
+    max-width: 100%;
+    height: auto; /* Keeps the proportions correct */
+}
+.small-image {
+    width: 50px;  /* Change this number to make it bigger or smaller */
+    height: auto;   /* This keeps the photo from looking squashed or stretched */
+    border-radius: 8px; /* Optional: adds nice rounded corners */
+}
